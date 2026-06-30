@@ -1,0 +1,6 @@
+{
+  "name": "Momentum AI",
+  "description": "An AI productivity companion that acts like a caring friend and personal coach to help you beat stress, plan tasks, and finish work before deadlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
